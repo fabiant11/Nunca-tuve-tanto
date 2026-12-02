@@ -10,7 +10,29 @@
 <title> 🎢 Salitre Magico</title>
 
 <style>
+    
+.miCarrusel{
+    width:100%;
+    max-width:700px;
+    margin:auto;
+}
 
+.miCarrusel img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    border-radius:22px;
+}
+
+.swiper-pagination-bullet{
+    background:white;
+    opacity:.5;
+}
+
+.swiper-pagination-bullet-active{
+    opacity:1;
+}
+    
 *{
     margin:0;
     padding:0;
@@ -258,11 +280,27 @@ que me encanta recordar contigo. ❤️
 
 <div class="galeria">
 
-<img src=../"IMG-20261025-WA0077.jpg">
+<div class="swiper miCarrusel">
 
-<img src=../"IMG-20261025-WA0074.jpg">
+    <div class="swiper-wrapper">
 
-<img src=../"IMG-20261025-WA0015.jpg">
+        <div class="swiper-slide">
+            <img src="IMG-20261025-WA0077.jpg">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="IMG-20261025-WA0074.jpg">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="IMG-20261025-WA0015.jpg">
+        </div>
+
+    </div>
+
+    <div class="swiper-pagination"></div>
+
+</div>
 
 </div>
 
