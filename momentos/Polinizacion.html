@@ -1,1 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
 
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title> 🐝🌹 Jardín Botanico </title>
+
+<style>
+    
+.miCarrusel{
+    width:100%;
+    max-width:700px;
+    margin:auto;
+}
+
+.miCarrusel img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    border-radius:22px;
+}
+
+.swiper-pagination-bullet{
+    background:white;
+    opacity:.5;
+}
+
+.swiper-pagination-bullet-active{
+    opacity:1;
+}
+    
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    line-height:1.8;
+}
+
+/* Barra superior */
+
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(15,15,15,.95);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    text-align:center;
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+nav a:hover{
+    opacity:.7;
+}
+
+/* Encabezado */
+
+header{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    padding:80px 20px 50px;
+}
+
+header h1{
+    font-size:48px;
+    font-weight:300;
+    margin-bottom:15px;
+}
+
+.fecha{
+    color:#a8a8a8;
+    margin-bottom:20px;
+}
+
+.frase{
+    max-width:700px;
+    margin:0 auto 40px;
+    color:#d4d4d4;
+    font-style:italic;
+    font-size:18px;
+}
+
+.principal{
+    width:100%;
+    border-radius:20px;
+    margin-top:20px;
+    box-shadow:0 10px 35px rgba(0,0,0,.35);
+}
+
+/* Secciones */
+
+section{
+    max-width:900px;
+    margin:auto;
+    padding:25px;
+}
+
+.card{
+    background:#171717;
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:30px;
+}
+
+.card h2{
+    font-size:28px;
+    font-weight:300;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+.card p{
+    color:#d5d5d5;
+    text-align:justify;
+}
+
+/* Galería */
+
+.galeria{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.galeria img,
+.galeria video{
+    width:100%;
+    border-radius:18px;
+}
+
+/* Frase final */
+
+.final{
+    text-align:center;
+    color:#cfcfcf;
+    font-style:italic;
+    margin:50px 0;
+}
+
+/* Botón */
+
+.button{
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+    border:1px solid white;
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.button:hover{
+    background:white;
+    color:black;
+}
+
+.navegacion{
+    text-align:center;
+    margin:50px 0 80px;
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="../index.html#momentos">← Volver a Momentos</a>
+
+</nav>
+
+<header class="recuerdo-header">
+
+<h1> 🐝🌹La Polinizacion</h1>
+
+<p class="fecha">
+Octubre 2026
+</p>
+
+<p class="frase">
+
+"Entre plantas, fotografías, caminatas y
+una que otra ocurrencia mía, otro día 
+bonito que terminó convirtiéndose en un 
+recuerdo especial contigo. ❤️🌿"
+
+</p>
+
+<img src="../IMG_4583_1(1).gif" class="principal">
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>✨ Lo que recuerdo de ese día</h2>
+
+<p>
+
+Llegamos al Jardín Botánico para ver la 
+exposición de plantas carnívoras. Dejamos 
+el carro en el parqueadero, hicimos la fila
+para comprar las boletas y finalmente 
+ingresamos.
+<br>
+Empezamos a recorrer el lugar, mirando los
+diferentes tipos de plantas, disfrutando 
+del paisaje y, por supuesto, tomándonos 
+fotografías juntos. También aprovechamos 
+para conocer un poquito más sobre las 
+plantas carnívoras y todas esas cosas 
+interesantes que encontramos durante el
+recorrido.
+<br>
+Pero, como no podía faltar alguna de mis 
+ocurrencias, en medio de la caminata se
+me ocurrió decirte que yo te iba a polinizar
+jajajajajajaja. ¡Y precisamente en ese 
+momento iba pasando una muchacha! No sé si 
+alcanzó a escuchar mi comentario, pero 
+nosotros seguimos caminando y terminamos 
+muriéndonos de la risa. 😂
+<br>
+Tanto así que terminé tomándote fotografías
+mientras tenías esa carcajada tan bonita, 
+justo después de mi comentario de la 
+polinización jajajajajajaja. Después 
+seguimos caminando, disfrutando de los 
+árboles, las plantas y todo ese ambiente 
+tan bonito. En algún momento nos sentamos a 
+descansar un rato porque ya estábamos
+cansados de tanto caminar. Y cuando
+pensábamos que nuestra aventura había 
+terminado, llegó el último inconveniente 
+del día: ¡el parqueadero no recibía
+transferencias! Nos tocó caminar como diez 
+cuadras para encontrar dónde retirar 
+dinero y poder sacar el carro jajajajajajaja.
+<br>
+Al final lo conseguimos, aunque ya 
+estábamos vueltos nada de tanto caminar.
+Regresamos al carro y finalmente 
+emprendimos el camino de regreso.
+Y así terminó otro de nuestros paseos: 
+aprendiendo sobre plantas, tomando 
+fotografías, riéndonos de mis comentarios 
+y caminando muchísimo más de lo que 
+teníamos planeado. Jajajajaja. ❤️
+
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>📸 Galería</h2>
+
+<div class="galeria">
+
+<div class="swiper miCarrusel">
+
+    <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+            <img src=../IMG-20261025-WA0077.jpg>
+        </div>
+
+        <div class="swiper-slide">
+            <img src=../IMG-20261025-WA0074.jpg>
+        </div>
+
+        <div class="swiper-slide">
+            <img src=../IMG-20261025-WA0015.jpg>
+        </div>
+
+    </div>
+
+    <div class="swiper-pagination"></div>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<h2>❤️ Lo que ese día me enseñó</h2>
+
+<p>
+
+Ese día me recordó que no necesitamos que
+todo salga perfecto para pasarla increíble.
+A veces basta con salir, probar cosas nuevas,
+reírnos de nuestras ocurrencias y hasta
+llevarnos unos cuantos sustos jajajajaja.
+<br>
+Me enseñó que me encanta vivir aventuras 
+contigo, verte hacer cosas por primera vez, 
+descubrir esos pequeños detalles tuyos y
+compartir momentos que quizás parecen simples,
+pero que terminan significando muchísimo para mí.
+<br>
+Porque al final, más que el parque, las 
+atracciones o las casas del terror, lo que 
+hace especial cada aventura es tenerte a mi 
+lado. ❤️
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>💭 Un detalle que nunca te dije</h2>
+
+<p>
+
+Creo que nunca te dije lo mucho que me
+gustó verte vivir algunas cosas por 
+primera vez. Verte subir a esa montaña
+rusa con todos esos nervios, hacerte la
+valiente y después gritar como si se
+acabara el mundo jajajajaja.
+<br>
+También me daba mucha ternura verte 
+asustarte en cada casa del terror, 
+especialmente con ese payaso que parecía 
+tener algo personal contigo jajajajaja.
+<br>
+Pero hay algo que me gusta todavía más:
+poder acompañarte a descubrir cosas nuevas,
+compartir esas aventuras y guardar
+recuerdos que después podemos recordar 
+entre risas. Y aunque esa noche terminaste
+agotada y dormida en el carro, yo me 
+fui con una sonrisa por todo lo que 
+habíamos vivido juntos. ❤️
+
+</p>
+
+</div>
+
+<p class="cita-final">
+
+"Gracias por seguir escribiendo esta historia conmigo. ❤️"
+
+</p>
+
+<div class="navegacion">
+
+<a href="../index.html#momentos" class="button">
+
+❤️ Volver a Momentos
+
+</a>
+
+</div>
+
+</section>
+
+</body>
+
+</html>
